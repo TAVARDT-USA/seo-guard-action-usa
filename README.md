@@ -1,4 +1,10 @@
-# TAVARDT SEO Guard Action: CI/CD Search Regression Prevention
+<p align="center">
+  <a href="https://tools.tavardt.com/meta-tags-checker/">
+    <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
+  </a>
+</p>
+
+# SEO Guard Action: CI/CD Search Regression Prevention
 
 [![Technical Audit](https://img.shields.io/badge/TAVARDT-Technical%20Audit-5b3cf5.svg)](https://tools.tavardt.com/meta-tags-checker/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
