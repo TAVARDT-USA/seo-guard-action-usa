@@ -1,5 +1,5 @@
 name: 'SEO Guard Action'
-description: 'Automated CI/CD search regression prevention. Audits built HTML pages for accidental noindex, canonicals, titles, meta descriptions, alt tags, and schema.'
+description: 'Automated CI/CD SEO regression guard. Audits HTML builds for accidental noindex, canonicals, meta tags, and Schema.org.'
 author: 'TAVARDT USA'
 
 branding:
